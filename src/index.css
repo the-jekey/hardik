@@ -1,0 +1,68 @@
+@import "tailwindcss";
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root{
+  /* Backgrounds */
+--bg-dark: #0B0612;
+--bg-gradient-start: #1A0A1F;
+--bg-gradient-end: #0B0612;
+
+/* Primary Pinks */
+--pink-primary: #FF4D8D;
+--pink-soft: #FFB3C6;
+--pink-light: #FFD1DC;
+--pink-hot: #FF6FA5;
+
+/* Card / Glass */
+--card-bg: rgba(255, 255, 255, 0.08);
+--card-border: rgba(255, 255, 255, 0.15);
+
+/* Text Colors */
+--text-white: #FFFFFF;
+--text-light: #E5E5E5;
+--text-muted: #B9B9B9;
+--text-dark: #1A1A1A;
+
+/* Progress / Accent */
+--progress-bg: #2A2A2A;
+--progress-fill-start: #FF4D8D;
+--progress-fill-end: #FFB3C6;
+
+/* Glow / Shadow */
+--pink-glow: rgba(255, 77, 141, 0.35);
+--soft-glow: rgba(255, 179, 198, 0.25);
+
+}
+
+body {
+  background: radial-gradient(
+    circle at top,
+    var(--bg-gradient-start),
+    var(--bg-gradient-end)
+  );
+}
+
+button {
+  background: linear-gradient(
+    135deg,
+    var(--pink-primary),
+    var(--pink-soft)
+  );
+}
+.py{
+  padding: 10px;
+  margin: 10px;
+}
+.boxpadding{
+  padding: 20px;
+}
+
+@font-face {
+       font-family: Font-2;
+       src: url(/CircularStd-Book.otf);
+}
